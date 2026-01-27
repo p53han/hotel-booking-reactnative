@@ -1,7 +1,4 @@
 
-<img src="https://github.com/p53han/hotel-booking-reactnative/blob/main/header.png"  alt="Icona"/>
-
-
 
 
 # Gestione Hotels
