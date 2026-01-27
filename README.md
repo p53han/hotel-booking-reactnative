@@ -1,5 +1,5 @@
 
-<img src="https://github.com/vittorioPiotti/Gestione-Hotel-PHP/blob/main/header.png"  alt="Icona"/>
+<img src="https://github.com/p53han/hotel-booking-reactnative/blob/main/header.png"  alt="Icona"/>
 
 
 
@@ -7,7 +7,7 @@
 # Gestione Hotels
 
 
-Link al Server di Gestione Hotels: [(link)](https://github.com/vittorioPiotti/Gestione-Hotels-Server)
+Link al Server di Gestione Hotels: [(link)](https://github.com/p53han/hotel-booking-reactnative)
 
 
 Applicazione per prenotare le stanze di un Hotel
